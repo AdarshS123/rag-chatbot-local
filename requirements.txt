@@ -1,0 +1,10 @@
+streamlit
+sentence-transformers==2.7.0
+faiss-cpu
+numpy
+pandas
+pypdf
+python-dotenv
+requests
+beautifulsoup4
+tqdm
